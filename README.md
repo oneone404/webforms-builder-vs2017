@@ -1,2 +1,11 @@
-# webforms-builder-vs2017
-Visual Studio 2017 extension: generate a ready-to-run Web Forms sample and use a configurable Responses API chat.
+# Web Forms Builder for Visual Studio 2017
+
+Download WebFormsBuilder_VS2017.vsix from Releases. Close Visual Studio, double-click the VSIX, then open Tools > Tao bai Web Forms.
+
+Generates the Ban Hang Web Forms sample with MasterPage, CSS, xuly.cs, SQL and a populated LocalDB MDF. Includes a configurable Responses API chat.
+
+Requires Visual Studio 2017 with ASP.NET web development, a .NET Framework targeting pack, and LocalDB 2016 or later to run the generated sample.
+
+No API credentials are included. Enter your own Base URL, model and API key in Chat configuration. Keys are protected with Windows DPAPI per user; chat history is held in memory only.
+
+Tested on one Windows computer; other physical machines have not yet been verified.
