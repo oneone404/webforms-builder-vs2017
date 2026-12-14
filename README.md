@@ -2,7 +2,7 @@
 
 Download WebFormsBuilder_VS2017.vsix from Releases. Close Visual Studio, double-click the VSIX, then open Tools > Tao bai Web Forms.
 
-Generates the Ban Hang Web Forms sample with MasterPage, CSS, xuly.cs, SQL and a populated LocalDB MDF. Includes a configurable Responses API chat.
+Generates three Web Forms samples: Ban Hang, Dien Thoai and Can Ho, with MasterPage, CSS, xuly.cs, SQL and populated LocalDB MDF files. Page code uses direct SQL without schema.json or a generic mapping runtime. Includes a configurable Responses API chat.
 
 Requires Visual Studio 2017 with ASP.NET web development, a .NET Framework targeting pack, and LocalDB 2016 or later to run the generated sample.
 
